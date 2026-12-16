@@ -72,7 +72,16 @@
       transition: 0.2s;
     }
     .btn.primary { background: var(--accent); border-color: var(--accent); color: #0f0f12; }
-    .btn:hover { transform: translateY(-2px); opacity: 0.9; }
+    .btn:hover  {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn.primary:hover {
+      color: #0f0f12;
+      opacity: 0.9;
+     }
+
     section { max-width: 900px; margin: 0 auto; padding: 4rem 5%; }
     h2 { font-size: 1.8rem; margin-bottom: 1.5rem; border-left: 4px solid var(--accent); padding-left: 0.8rem; }
     .gig-list { display: grid; gap: 0.8rem; }
