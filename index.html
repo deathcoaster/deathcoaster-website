@@ -4,138 +4,63 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DeathCoaster</title>
-	<link rel="icon" type="image/png" href="logo.png" />
-
-<meta property="og:title" content="DeathCoaster – Metal aus Gellek" />
-<meta property="og:description" content="Offizielle Website von DeathCoaster. Musik, Live-Termine, Info, Merch & Booking." />
-<meta property="og:image" content="https://deathcoaster.com/preview.jpg" />
-<meta property="og:url" content="https://deathcoaster.com" />
-<meta property="og:type" content="website" />
-<meta property="og:image:width" content="1024" />
-<meta property="og:image:height" content="1024" />
-<meta name="twitter:card" content="summary" />
-<meta name="twitter:image" content="https://deathcoaster.com/preview.jpg" />
-
-
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta property="og:title" content="DeathCoaster – Metal aus Gellek" />
+  <meta property="og:description" content="Offizielle Website von DeathCoaster. Neues Album 'The Importance of Saving Lives' ab 30.12. auf allen Plattformen!" />
+  <meta property="og:image" content="https://deathcoaster.com/preview.jpg" />
+  <meta property="og:url" content="https://deathcoaster.com" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1024" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:image" content="https://deathcoaster.com/preview.jpg" />
   <style>
-    :root {
-      --bg: #0f0f12;
-      --card: #18181d;
-      --text: #f4f4f6;
-      --muted: #a0a0ab;
-      --accent: #a3d97c;
-    }
+    :root { --bg: #0f0f12; --card: #18181d; --text: #f4f4f6; --muted: #a0a0ab; --accent: #a3d97c; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    header {
-      padding: 1rem 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #26262e;
-      position: sticky;
-      top: 0;
-      background: rgba(15, 15, 18, 0.9);
-      backdrop-filter: blur(8px);
-      z-index: 100;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-    }
-    .brand img {
-      height: 55px; 
-      width: auto;
-    }
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      margin-left: 1.2rem;
-      font-size: 0.95rem;
-    }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #26262e; position: sticky; top: 0; background: rgba(15, 15, 18, 0.9); backdrop-filter: blur(8px); z-index: 100; }
+    .brand { display: flex; align-items: center; text-decoration: none; }
+    .brand img { height: 55px; width: auto; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.2rem; font-size: 0.95rem; }
     nav a:hover { color: var(--text); }
-    .hero {
-      text-align: center;
-      padding: 4.5rem 5% 5rem;
-      background: radial-gradient(circle at top, #152414, var(--bg) 70%);
-    }
-    .hero-logo {
-      max-width: 550px;
-      width: 90%;
-      height: auto;
-      margin: 0 auto 1.5rem;
-      display: block;
-    }
+    .hero { text-align: center; padding: 4.5rem 5% 5rem; background: radial-gradient(circle at top, #152414, var(--bg) 70%); }
+    .hero-logo { max-width: 850px; width: 100%; height: auto; margin: 0 auto -3.0rem; display: block; }
     .hero p { color: var(--muted); max-width: 600px; margin: 0 auto 2rem; font-size: 1.15rem; }
     .btn-group { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
-    .btn {
-      padding: 0.75rem 1.4rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid #2e2e38;
-      transition: 0.2s;
-    }
+    .btn { padding: 0.75rem 1.4rem; border-radius: 6px; text-decoration: none; font-weight: 600; background: var(--card); color: var(--text); border: 1px solid #2e2e38; transition: 0.2s; display: inline-block; }
     .btn.primary { background: var(--accent); border-color: var(--accent); color: #0f0f12; }
-    .btn:hover  {
-      transform: translateY(-2px);
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .btn.primary:hover {
-      color: #0f0f12;
-      opacity: 0.9;
-     }
-
+    .btn:hover { transform: translateY(-2px); border-color: var(--accent); color: var(--accent); }
+    .btn.primary:hover { color: #0f0f12; opacity: 0.9; }
     section { max-width: 900px; margin: 0 auto; padding: 4rem 5%; }
     h2 { font-size: 1.8rem; margin-bottom: 1.5rem; border-left: 4px solid var(--accent); padding-left: 0.8rem; }
-    .gig-list { display: grid; gap: 0.8rem; }
-    .gig {
-      background: var(--card);
-      padding: 1rem 1.2rem;
-      border-radius: 8px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.5rem;
+    
+    /* Neues Styling für den Album-Release */
+    .release-card { display: flex; gap: 2rem; align-items: center; }
+    .album-cover { width: 280px; max-width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px; border: 1px solid #2e2e38; flex-shrink: 0; }
+    .release-info h3 { font-size: 1.6rem; margin-bottom: 0.4rem; }
+    .release-badge { display: inline-block; background: rgba(163, 217, 124, 0.15); color: var(--accent); font-weight: 700; font-size: 0.85rem; padding: 0.25rem 0.7rem; border-radius: 4px; margin-bottom: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    .release-info p { color: var(--muted); margin-bottom: 1.5rem; }
+    @media (max-width: 680px) {
+      .release-card { flex-direction: column; text-align: center; }
+      .release-info .btn-group { justify-content: center; }
     }
+
+    .gig-list { display: grid; gap: 0.8rem; }
+    .gig { background: var(--card); padding: 1rem 1.2rem; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
     .gig-date { font-weight: 700; color: var(--accent); }
     .card { background: var(--card); padding: 1.5rem; border-radius: 8px; }
-    .band-photo {
-      width: 100%;
-      max-height: 450px;
-      object-fit: cover;
-      border-radius: 6px;
-      margin-bottom: 1.2rem;
-      display: block;
-    }
-    footer {
-      text-align: center;
-      padding: 2.5rem 5%;
-      border-top: 1px solid #26262e;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
+    .band-photo { width: 100%; max-height: 450px; object-fit: cover; border-radius: 6px; margin-bottom: 1.2rem; display: block; }
+    footer { text-align: center; padding: 2.5rem 5%; border-top: 1px solid #26262e; color: var(--muted); font-size: 0.9rem; }
     footer a { color: var(--muted); margin: 0 0.6rem; }
   </style>
 </head>
 <body>
-
   <header>
     <a href="#" class="brand">
       <img src="logo.png" alt="DeathCoaster" />
     </a>
     <nav>
-      <a href="#musik">Musik</a>
+      <a href="#release">Neues Album</a>
       <a href="#gigs">Live</a>
       <a href="#band">Band</a>
       <a href="#kontakt">Kontakt</a>
@@ -154,7 +79,24 @@
       <a href="https://www.instagram.com/death.coaster/" class="btn" target="_blank" rel="noopener noreferrer">Instagram</a>
     </div>
   </div>
-	
+
+  <section id="release">
+    <h2>Neue EP</h2>
+    <div class="card release-card">
+      <img src="cover.jpg" alt="The Importance of Saving Lives Album Cover" class="album-cover" />
+      <div class="release-info">
+        <span class="release-badge">Release: 30.12.2026</span>
+        <h3>The Importance of Saving Lives</h3>
+        <p>Unser neues Album erscheint am <strong>30. Dezember</strong> auf allen gängigen Streaming-Plattformen.</p>
+        <div class="btn-group" style="justify-content: flex-start;">
+          <a href="#" class="btn primary" target="_blank">Spotify</a>
+          <a href="#" class="btn" target="_blank">YouTube</a>
+          <a href="https://deathcoaster.bandcamp.com" class="btn" target="_blank" rel="noopener noreferrer">Bandcamp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="gigs">
     <h2>Live-Termine</h2>
     <div class="gig-list">
@@ -163,20 +105,9 @@
         <span>TBA</span>
         <a href="#" class="btn">Tickets / Info</a>
       </div>
-
-      <!-- <div class="gig">
-        <span class="gig-date">14.03.2026</span>
-        <span>Dortmund – Clubname</span>
-        <a href="#" class="btn">Tickets / Info</a>
-      </div>
-      <div class="gig">
-        <span class="gig-date">28.04.2026</span>
-        <span>Bochum – Location</span>
-        <a href="#" class="btn">Eintritt frei</a>
-      </div> -->
     </div>
   </section>
-	
+
   <section id="band">
     <h2>Bio</h2>
     <div class="card">
@@ -196,10 +127,8 @@
   <footer>
     <p>&copy; 2026 DeathCoaster</p>
     <p style="margin-top: 0.5rem;">
-      <a href="impressum.html">Impressum</a> |
-      <a href="datenschutz.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a> | <a href="datenschutz.html">Datenschutz</a>
     </p>
   </footer>
-
 </body>
 </html>
