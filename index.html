@@ -24,20 +24,16 @@
     nav a { color: var(--muted); text-decoration: none; margin-left: 1.2rem; font-size: 0.95rem; }
     nav a:hover { color: var(--text); }
     .hero { text-align: center; padding: 0.0rem 5% 5rem; background: radial-gradient(circle at top, #152414, var(--bg) 70%); }
-    .hero-logo {  max-width: 850px; width: 100%; height: auto; margin: -0.5rem auto -3.0rem; display: block; pointer-events: none; animation: logo-flash 6.5s infinite; }
-
-        @keyframes logo-flash {
-      0%, 18%, 22%, 25%, 53%, 57%, 100% {
-        filter: drop-shadow(0 0 0px transparent);
-      }
-      20%, 24% {
-        filter: drop-shadow(0 0 3px #ffffff) drop-shadow(0 0 12px var(--accent));
-      }
-      55% {
-        filter: drop-shadow(0 0 2px #ffffff) drop-shadow(0 0 20px var(--accent));
-      }
-      
+    .hero-logo {  
+      max-width: 850px; 
+      width: 100%; 
+      height: auto; 
+      margin: -0.5rem auto -3.0rem; 
+      display: block; 
+      pointer-events: none; 
     }
+
+
     .hero p { color: var(--muted); max-width: 600px; margin: 0 auto 2rem; font-size: 1.15rem; }
     .btn-group { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; }
     .btn { padding: 0.75rem 1.4rem; border-radius: 6px; text-decoration: none; font-weight: 600; background: var(--card); color: var(--text); border: 1px solid #2e2e38; transition: 0.2s; display: inline-block; }
