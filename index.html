@@ -92,6 +92,29 @@
         margin-bottom: 1rem;
       }
     }
+    /* Gleichmäßiges Button-Raster ausschließlich im EP-Bereich */
+    .release-info { flex: 1; min-width: 0; }
+    .release-info .release-btns {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.65rem;
+    }
+    .release-btns .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0.75rem 0.35rem;
+      font-size: 0.9rem;
+    }
+    .release-btns .btn:first-child { grid-column: 1 / -1; }
+    @media (max-width: 760px) {
+      .release-card { flex-direction: column; text-align: center; }
+      .release-info { width: 100%; }
+    }
+    @media (max-width: 380px) {
+      .release-info .release-btns { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -113,8 +136,8 @@
     </h1>
     <p>Metal aus Gellek</p>
     <div class="btn-group">
-      <a href="#" class="btn primary" target="_blank">Spotify</a>
-      <a href="#" class="btn" target="_blank">YouTube</a>
+      <a href="https://open.spotify.com/album/4gbY3yyOyfMoQT3SflCT5G" class="btn primary" target="_blank" rel="noopener noreferrer">Spotify</a>
+      <a href="https://music.youtube.com/browse/MPREb_4LoUxkXa95e" class="btn" target="_blank" rel="noopener noreferrer">YouTube Music</a>
       <a href="https://deathcoaster.bandcamp.com" class="btn" target="_blank" rel="noopener noreferrer">Bandcamp</a>
       <a href="https://www.instagram.com/death.coaster/" class="btn" target="_blank" rel="noopener noreferrer">Instagram</a>
     </div>
@@ -125,12 +148,13 @@
     <div class="card release-card">
       <img src="cover.jpg" alt="The Importance of Saving Lives Album Cover" class="album-cover" />
       <div class="release-info">
-        <span class="release-badge">Release: 30.12.2026</span>
+        <span class="release-badge">Out now · 30.12.2026</span>
         <h3>The Importance of Saving Lives</h3>
-        <p>Unsere neue EP erscheint am <strong>30. Dezember</strong> auf allen gängigen Streaming-Plattformen.</p>
+        <p><strong>The Importance of Saving Lives</strong> – unsere neue EP. Seit dem 30. Dezember 2026 auf allen gängigen Streaming-Plattformen verfügbar.</p>
         <div class="btn-group release-btns">
-          <a href="#" class="btn primary" target="_blank">Spotify</a>
-          <a href="#" class="btn" target="_blank">YouTube</a>
+          <a href="https://music.imusician.pro/a/J9rVEOxA" class="btn" target="_blank" rel="noopener noreferrer">Jetzt anhören</a>
+          <a href="https://open.spotify.com/album/4gbY3yyOyfMoQT3SflCT5G" class="btn primary" target="_blank" rel="noopener noreferrer">Spotify</a>
+          <a href="https://music.youtube.com/browse/MPREb_4LoUxkXa95e" class="btn" target="_blank" rel="noopener noreferrer">YouTube Music</a>
           <a href="https://deathcoaster.bandcamp.com" class="btn" target="_blank" rel="noopener noreferrer">Bandcamp</a>
         </div>
       </div>
